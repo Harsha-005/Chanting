@@ -1,0 +1,6 @@
+{
+  "name": "Divine Darshan",
+  "description": "A beautiful, user-friendly bilingual (English & Telugu) Japa chanting counter and spiritual companion. Features customizable daily goals, sound styles, session notes, a weekly stats visualizer, daily spiritual slokas, and a server-side Gemini-powered spiritual Q&A assistant (Satsang).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
